@@ -22,6 +22,13 @@ mesa estiver cheia;
 • permitir a um jogador deixar a mesa ao final de cada rodada, dando a vez ao observador que
 esteja mais tempo à espera;
 
-![](file:///C:/Users/fabd1/OneDrive/Ambiente%20de%20Trabalho/Capturar.PNG)
+
+
+
+![](https://github.com/fabioabd99/BlackJack_multiplayer/blob/main/projetoCliente/Capturar.PNG)
+
+
+
+![](https://github.com/fabioabd99/BlackJack_multiplayer/blob/main/projetoCliente/Capturar1.PNG)
 
 
