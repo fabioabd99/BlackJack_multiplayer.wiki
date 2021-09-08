@@ -1,4 +1,4 @@
-# Para o projeto final da disciplina foi-nos proposto realizar o jogo do BlackJack multiplayer com capacidade maxima para 3 jogadores simultaneamente.
+## Para o projeto final da disciplina foi-nos proposto realizar o jogo do BlackJack multiplayer com capacidade maxima para 3 jogadores simultaneamente.
 
 ## Objetivos gerais da aplicação:
 • permitir a realização de jogos de Blackjack em uma mesa com um máximo de 3 jogadores e o
